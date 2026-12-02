@@ -64,6 +64,16 @@ body {
   font-family: var(--font-geist-sans), sans-serif;
 }
 
+/* Tailwind v4 Preflight no longer sets cursor: pointer on buttons (it matches
+   the browser default now). Restore the expected affordance site-wide so every
+   button, present and future, reads as clickable. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
 @utility animate-fade-in-up {
   animation: fade-in-up 0.6s ease-out both;
 }

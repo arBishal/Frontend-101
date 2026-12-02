@@ -34,28 +34,24 @@ export const concepts: Concept[] = [
     slug: "responsiveness",
     title: "Responsiveness",
     description: "Making layouts adapt to any screen size.",
-
     icon: Monitor,
   },
   {
     slug: "components",
     title: "Components",
     description: "Why we build UIs out of reusable pieces.",
-
     icon: Puzzle,
   },
   {
     slug: "state",
     title: "State",
     description: "How apps remember things that change.",
-
     icon: ToggleRight,
   },
   {
     slug: "api-calls",
     title: "API Calls",
     description: "How the frontend asks a server for data.",
-
     icon: Cloud,
   },
   {
@@ -63,7 +59,6 @@ export const concepts: Concept[] = [
     title: "Frameworks",
     description:
       "A pre-built foundation that handles the repetitive parts of building an app.",
-
     icon: Code,
     children: [
       { slug: "frameworks", title: "Overview" },
@@ -75,7 +70,6 @@ export const concepts: Concept[] = [
     slug: "accessibility",
     title: "Accessibility",
     description: "Making sure the UI works for everyone.",
-
     icon: Eye,
   },
 ];

@@ -12,9 +12,6 @@ import SectionLabel from "@/app/components/ui/SectionLabel";
 import ConceptHeader from "@/app/components/ConceptHeader";
 import ProblemCards from "@/app/components/ProblemCards";
 
-export const metadata = conceptMetadata("frameworks");
-const concept = getConcept("frameworks");
-
 const problems = [
   {
     icon: MousePointerClick,
@@ -40,6 +37,9 @@ const problems = [
       "Real apps need navigation, shared layouts, and data loading. Rather than invent conventions for each one, you inherit a set that already works.",
   },
 ];
+
+export const metadata = conceptMetadata("frameworks");
+const concept = getConcept("frameworks");
 
 export default function FrameworksPage() {
   return (

@@ -125,7 +125,7 @@ export default function ApiCallsPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-subtle mb-4 text-sm">
+        <p className="text-muted mb-4">
           This demo fetches a Pokémon by name or ID from{" "}
           <a
             href="https://pokeapi.co"

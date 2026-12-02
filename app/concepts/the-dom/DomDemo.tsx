@@ -492,17 +492,17 @@ export default function DomDemo() {
       <div className="space-y-3">
         <p className="text-subtle text-xs lg:text-sm">
           The <span className="text-body font-medium">source</span> is the HTML
-          you wrote — it never changes. The{" "}
+          you wrote; it never changes. The{" "}
           <span className="text-body font-medium">live DOM</span> is what the
           browser renders right now. Lines only in the source are{" "}
           <span className="font-medium text-red-600 dark:text-red-400">
             red
-          </span>{" "}
-          — removed from the live DOM. Lines only in the live DOM are{" "}
+          </span>
+          : removed from the live DOM. Lines only in the live DOM are{" "}
           <span className="font-medium text-emerald-700 dark:text-emerald-400">
             green
-          </span>{" "}
-          — added since the source was written.
+          </span>
+          : added since the source was written.
         </p>
         <DiffPanel rows={diffHtml(SOURCE_HTML, treeToHtml(tree))} />
       </div>
