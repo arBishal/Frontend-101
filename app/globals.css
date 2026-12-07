@@ -19,6 +19,7 @@
   --raised: #fafafa; /* zinc-50 */
   --inset: #f4f4f5; /* zinc-100 */
   --header: #e4e4e7; /* zinc-200 — panel/tab header fill */
+  --focus-ring: #71717a; /* zinc-500 */
 }
 
 .dark {
@@ -35,6 +36,7 @@
   --raised: #18181b; /* zinc-900 */
   --inset: #27272a; /* zinc-800 */
   --header: #27272a; /* zinc-800 */
+  --focus-ring: #a1a1aa; /* zinc-400 */
 }
 
 @theme inline {
@@ -63,6 +65,18 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-atkinson), sans-serif;
+}
+
+/* Site-wide keyboard focus ring. Lives in @layer base so components that opt
+   into their own focus style (Input, the resize handle, the DOM tree rows via
+   focus-visible:ring utilities) override it, while every other button, link,
+   and nav item gets a visible indicator for free. Outline, not box-shadow, so
+   it is never clipped by an overflow-hidden ancestor. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
 }
 
 /* Tailwind v4 Preflight no longer sets cursor: pointer on buttons (it matches
