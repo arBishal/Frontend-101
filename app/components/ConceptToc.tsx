@@ -12,21 +12,28 @@ export default function ConceptToc() {
   const [activeId, setActiveId] = useState<string | null>(null);
   const [progress, setProgress] = useState(0);
 
-  // Read the section labels straight from the rendered page, so the TOC always
-  // matches the prose with no per-page wiring. Re-run on navigation, since the
-  // App Router swaps the DOM and the old nodes go stale (see the discoveries doc).
+  // Read the section labels from the rendered page so the TOC mirrors the prose
+  // with no per-page wiring. On client-side navigation the new page can mount a
+  // tick after this effect runs, so a MutationObserver re-scans when the content
+  // lands. The functional update bails when the headings are unchanged, so demo
+  // DOM churn doesn't trigger re-renders.
   useEffect(() => {
-    const nodes = Array.from(
-      document.querySelectorAll<HTMLElement>("#main-content [data-toc]"),
-    );
-    // Headings can only be read from the DOM after the page renders, so this
-    // post-render read is unavoidable; it runs once per navigation.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setHeadings(
-      nodes
+    const main = document.getElementById("main-content");
+    if (!main) return;
+    const scan = () => {
+      const next = Array.from(main.querySelectorAll<HTMLElement>("[data-toc]"))
         .filter((n) => n.id)
-        .map((n) => ({ id: n.id, text: n.textContent?.trim() ?? "" })),
-    );
+        .map((n) => ({ id: n.id, text: n.textContent?.trim() ?? "" }));
+      setHeadings((prev) =>
+        prev.length === next.length && prev.every((h, i) => h.id === next[i].id)
+          ? prev
+          : next,
+      );
+    };
+    scan();
+    const observer = new MutationObserver(scan);
+    observer.observe(main, { childList: true, subtree: true });
+    return () => observer.disconnect();
   }, [pathname]);
 
   // Scroll-spy: highlight whichever section is near the top of the viewport.
