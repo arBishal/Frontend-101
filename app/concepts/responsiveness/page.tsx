@@ -49,9 +49,9 @@ export default function ResponsivenessPage() {
           is given. Instead of building a phone version and a desktop version,
           you write one set of HTML and CSS that reorganizes itself based on the
           space available. The core tool is the{" "}
-          <span className="text-strong italic">breakpoint</span>: a CSS rule that
-          says “once the screen is wider than X pixels, apply these styles.”
-          Below that width a different set takes over. That is how a
+          <span className="text-strong italic">breakpoint</span>: a CSS rule
+          that says “once the screen is wider than X pixels, apply these
+          styles.” Below that width a different set takes over. That is how a
           three-column grid collapses into a single-column stack without
           touching the HTML.
         </p>

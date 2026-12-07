@@ -47,9 +47,9 @@ export default function ComponentsPage() {
         </p>
         <p>
           Think of components like LEGO bricks, but notice{" "}
-          <em className="text-strong">why</em> they snap together. It is the stud,
-          one standardized bump every brick agrees on, so a piece from one set
-          fits a piece from another. A component’s{" "}
+          <em className="text-strong">why</em> they snap together. It is the
+          stud, one standardized bump every brick agrees on, so a piece from one
+          set fits a piece from another. A component’s{" "}
           <span className="text-strong italic">props</span> are that stud: the
           small, agreed-on set of inputs it accepts. Anything can use the
           component by supplying those inputs, without knowing a thing about

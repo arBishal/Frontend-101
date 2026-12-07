@@ -130,7 +130,7 @@ export default function ComponentDemo() {
   }
 
   return (
-    <div className="font-sans space-y-4 leading-normal">
+    <div className="space-y-4 font-sans leading-normal">
       {/* Live Preview — full width */}
       <Card className="flex flex-col items-start gap-4 xl:flex-row xl:items-center xl:justify-around xl:gap-6">
         {variants.map((variant) => (

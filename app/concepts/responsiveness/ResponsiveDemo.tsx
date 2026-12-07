@@ -77,7 +77,7 @@ export default function ResponsiveDemo() {
   const activePreset = getActivePreset();
 
   return (
-    <div className="font-sans flex flex-col gap-6 leading-normal">
+    <div className="flex flex-col gap-6 font-sans leading-normal">
       {/* Controls */}
       <div className="flex flex-col gap-3 sm:flex-row">
         {PRESETS.map(({ label, icon: Icon, range, width: presetWidth }) => (

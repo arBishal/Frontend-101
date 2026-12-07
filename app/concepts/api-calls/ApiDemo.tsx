@@ -134,7 +134,7 @@ export default function ApiDemo() {
   }
 
   return (
-    <div className="font-sans flex flex-col gap-4 leading-normal sm:flex-row">
+    <div className="flex flex-col gap-4 font-sans leading-normal sm:flex-row">
       {/* Request Card */}
       <Card className="w-full space-y-5">
         <div className="flex gap-2">

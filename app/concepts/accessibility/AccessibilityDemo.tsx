@@ -33,7 +33,7 @@ export default function AccessibilityDemo() {
   const score = fixKeys.filter((k) => fixes[k]).length;
 
   return (
-    <div className="font-sans flex flex-col gap-4 leading-normal sm:flex-row">
+    <div className="flex flex-col gap-4 font-sans leading-normal sm:flex-row">
       {/* Login Form */}
       <Card className="w-full space-y-5">
         {/* Logo */}

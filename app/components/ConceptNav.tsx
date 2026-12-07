@@ -16,7 +16,7 @@ export default function ConceptNav() {
     currentIndex < concepts.length - 1 ? concepts[currentIndex + 1] : null;
 
   return (
-    <div className="font-sans grid grid-cols-3 items-center pt-6 lg:pt-8">
+    <div className="grid grid-cols-3 items-center pt-6 font-sans lg:pt-8">
       {prev ? (
         <Link
           href={`/concepts/${prev.slug}`}

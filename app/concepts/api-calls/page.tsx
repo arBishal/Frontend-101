@@ -92,9 +92,9 @@ export default function ApiCallsPage() {
         <SectionLabel>The four request methods</SectionLabel>
         <p>
           Every API call carries a{" "}
-          <span className="text-strong italic">method</span>: one word that tells
-          the server what you want done. Four of them cover almost everything
-          you will do:
+          <span className="text-strong italic">method</span>: one word that
+          tells the server what you want done. Four of them cover almost
+          everything you will do:
         </p>
         <ul className="list-inside list-disc space-y-1.5">
           <li>

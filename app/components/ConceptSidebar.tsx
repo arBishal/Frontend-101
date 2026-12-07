@@ -137,7 +137,7 @@ export default function ConceptSidebar() {
   }
 
   return (
-    <aside className="border-default sticky top-bar h-body z-10 w-14 shrink-0 overflow-visible border-r lg:w-64">
+    <aside className="border-default top-bar h-body sticky z-10 w-14 shrink-0 overflow-visible border-r lg:w-64">
       {/* Mobile overlay panel */}
       {mobileExpanded && (
         <div className="bg-surface border-default absolute top-0 left-0 z-20 h-full w-48 border-r lg:hidden">

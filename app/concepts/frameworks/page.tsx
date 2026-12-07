@@ -59,8 +59,8 @@ export default function FrameworksPage() {
           repetitive, error-prone parts of building a UI, from DOM updates to
           state management to routing. Instead of telling the browser{" "}
           <em className="text-strong">how</em> to change the page step by step,
-          you describe <em className="text-strong">what</em> it should look like,
-          and the framework works out the steps.
+          you describe <em className="text-strong">what</em> it should look
+          like, and the framework works out the steps.
         </p>
       </div>
 

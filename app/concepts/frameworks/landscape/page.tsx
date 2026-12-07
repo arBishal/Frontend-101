@@ -95,7 +95,7 @@ export default function LandscapePage() {
             Last reviewed July 2026
           </span>
         </div>
-        <div className="font-sans grid grid-cols-1 gap-4 leading-normal sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 font-sans leading-normal sm:grid-cols-2">
           {frameworks.map(
             ({
               name,

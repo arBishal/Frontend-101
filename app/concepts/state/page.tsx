@@ -41,9 +41,9 @@ export default function StatePage() {
         <p>
           State is data that changes over time. A plain HTML page is static: its
           content is baked in and never moves. State is what makes a UI{" "}
-          <em className="text-strong">interactive</em>, the value behind a counter
-          that climbs, a menu that knows whether it is open, a text field that
-          updates as you type.
+          <em className="text-strong">interactive</em>, the value behind a
+          counter that climbs, a menu that knows whether it is open, a text
+          field that updates as you type.
         </p>
         <p>
           In frameworks like React, state is a special kind of variable. When

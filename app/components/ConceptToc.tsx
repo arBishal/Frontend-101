@@ -96,7 +96,9 @@ export default function ConceptToc() {
               aria-current={activeId === id ? "location" : undefined}
               className={cn(
                 "block py-1 text-base transition-colors",
-                activeId === id ? "text-strong" : "text-muted hover:text-strong",
+                activeId === id
+                  ? "text-strong"
+                  : "text-muted hover:text-strong",
               )}
             >
               {text}
