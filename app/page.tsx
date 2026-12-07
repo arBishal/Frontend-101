@@ -8,6 +8,12 @@ import { concepts } from "@/app/lib/concepts";
 // Curated, most recent user-facing changes only — not an exhaustive log.
 const changelog = [
   {
+    date: "2026-12-08",
+    title: "Easier to read and navigate",
+    description:
+      "A high-contrast reading font and an on-page table of contents that tracks where you are in each concept.",
+  },
+  {
     date: "2026-07-24",
     title: "Consistent theming",
     description:
@@ -18,12 +24,6 @@ const changelog = [
     title: "Keyboard-friendly demos",
     description:
       "Every interactive demo now works fully from the keyboard, including the drag-to-resize viewport.",
-  },
-  {
-    date: "2026-07-21",
-    title: "Clearer explanations",
-    description:
-      "All seven concepts rewritten for clarity, each closing with a single-sentence takeaway.",
   },
 ];
 
