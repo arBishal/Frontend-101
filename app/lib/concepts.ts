@@ -60,11 +60,6 @@ export const concepts: Concept[] = [
     description:
       "A pre-built foundation that handles the repetitive parts of building an app.",
     icon: Code,
-    children: [
-      { slug: "frameworks", title: "Overview" },
-      { slug: "frameworks/see-the-diff", title: "See the Difference" },
-      { slug: "frameworks/landscape", title: "Landscape" },
-    ],
   },
   {
     slug: "accessibility",
