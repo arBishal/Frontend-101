@@ -4,28 +4,40 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafafa; /* zinc-50 */
+  --foreground: #09090b; /* zinc-950 — max-contrast prose */
 
   /* Semantic chrome tokens — light. Each flips in .dark below, so utilities
      (text-strong, border-default, bg-inset…) need no dark: variant. */
-  --fg-strong: #18181b; /* zinc-900 */
+  --fg-strong: #09090b; /* zinc-950 */
   --fg-body: #3f3f46; /* zinc-700 */
   --fg-muted: #52525b; /* zinc-600 */
   --fg-subtle: #71717a; /* zinc-500 */
   --fg-code: #27272a; /* zinc-800 — inline <code> */
   --border: #e4e4e7; /* zinc-200 */
-  --surface: #ffffff; /* white  */
-  --raised: #fafafa; /* zinc-50 */
-  --inset: #f4f4f5; /* zinc-100 */
+  --surface: #fafafa; /* zinc-50 — matches background */
+  --raised: #f4f4f5; /* zinc-100 */
+  --inset: #e4e4e7; /* zinc-200 */
   --header: #e4e4e7; /* zinc-200 — panel/tab header fill */
+  --focus-ring: #71717a; /* zinc-500 */
+
+  /* Nav and footer share this height; the content rails fill the rest of the
+     viewport (100dvh - --bar-h), so nav+body or body+footer each equal a
+     screen. Bumped at lg to match the taller nav/footer there. */
+  --bar-h: 3.5rem;
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --bar-h: 4rem;
+  }
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --background: #09090b; /* zinc-950 */
+  --foreground: #fafafa; /* zinc-50 — max-contrast prose */
 
-  --fg-strong: #fafafa; /* zinc-50  */
+  --fg-strong: #fafafa; /* zinc-50 */
   --fg-body: #d4d4d8; /* zinc-300 */
   --fg-muted: #a1a1aa; /* zinc-400 */
   --fg-subtle: #a1a1aa; /* zinc-400 */
@@ -35,13 +47,15 @@
   --raised: #18181b; /* zinc-900 */
   --inset: #27272a; /* zinc-800 */
   --header: #27272a; /* zinc-800 */
+  --focus-ring: #a1a1aa; /* zinc-400 */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-atkinson);
+  --font-mono: var(--font-atkinson-mono);
+  --font-reading: var(--font-atkinson);
   --text-xxs: 0.625rem;
 
   /* Chrome tokens → utilities: text-{strong,body,muted,subtle},
@@ -58,10 +72,49 @@
   --color-header: var(--header);
 }
 
+html {
+  /* Smooth in-page anchor jumps (section links). The prefers-reduced-motion
+     block below resets this to auto. */
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), sans-serif;
+  font-family: var(--font-atkinson), sans-serif;
+}
+
+/* Site-wide keyboard focus ring. Lives in @layer base so components that opt
+   into their own focus style (Input, the resize handle, the DOM tree rows via
+   focus-visible:ring utilities) override it, while every other button, link,
+   and nav item gets a visible indicator for free. Outline, not box-shadow, so
+   it is never clipped by an overflow-hidden ancestor. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Tailwind v4 Preflight no longer sets cursor: pointer on buttons (it matches
+   the browser default now). Restore the expected affordance site-wide so every
+   button, present and future, reads as clickable. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Shared nav/footer height and the rail height derived from it. */
+@utility h-bar {
+  height: var(--bar-h);
+}
+@utility top-bar {
+  top: var(--bar-h);
+}
+@utility h-body {
+  height: calc(100dvh - var(--bar-h));
 }
 
 @utility animate-fade-in-up {

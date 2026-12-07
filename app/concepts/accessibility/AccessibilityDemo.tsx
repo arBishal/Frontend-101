@@ -33,7 +33,7 @@ export default function AccessibilityDemo() {
   const score = fixKeys.filter((k) => fixes[k]).length;
 
   return (
-    <div className="flex flex-col gap-4 sm:flex-row">
+    <div className="flex flex-col gap-4 font-sans leading-normal sm:flex-row">
       {/* Login Form */}
       <Card className="w-full space-y-5">
         {/* Logo */}
@@ -101,11 +101,11 @@ export default function AccessibilityDemo() {
         {/* Log In button */}
         <div className="flex justify-end">
           {fixes.keyboard ? (
-            <button className="w-full rounded-md bg-zinc-900 px-6 py-2 text-center text-sm font-medium text-white transition-colors outline-none hover:bg-zinc-700 focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 focus:ring-offset-white sm:w-auto dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300 dark:focus:ring-offset-zinc-900">
+            <button className="w-full rounded-md bg-zinc-900 px-6 py-2 text-center text-sm font-medium text-zinc-50 transition-colors outline-none hover:bg-zinc-700 focus:ring-2 focus:ring-emerald-500 focus:ring-offset-2 focus:ring-offset-zinc-50 sm:w-auto dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300 dark:focus:ring-offset-zinc-900">
               Log In
             </button>
           ) : (
-            <div className="w-full cursor-pointer rounded-md bg-zinc-900 px-6 py-2 text-center text-sm font-medium text-white select-none sm:w-auto dark:bg-zinc-100 dark:text-zinc-900">
+            <div className="w-full cursor-pointer rounded-md bg-zinc-900 px-6 py-2 text-center text-sm font-medium text-zinc-50 select-none sm:w-auto dark:bg-zinc-100 dark:text-zinc-900">
               Log In
             </div>
           )}

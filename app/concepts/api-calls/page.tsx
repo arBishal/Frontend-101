@@ -9,21 +9,21 @@ import ProblemCards from "@/app/components/ProblemCards";
 const problems = [
   {
     icon: EyeOff,
-    title: "The blank six seconds",
+    title: "Nothing loads on its own",
     description:
-      "On hotel wifi your profile page takes six seconds to load its data. You only built the success screen, so for those six seconds the user stares at an empty rectangle with no spinner, unable to tell whether it is broken or just busy.",
+      "Almost everything an app displays, prices, feeds, profiles, does not ship with the app. It has to be fetched, or the screen has nothing to show.",
   },
   {
     icon: Loader,
-    title: "The spinner with no exit",
+    title: "Time and failure, built in",
     description:
-      "The request fails, but nothing was written to catch a failure, so the loading spinner just spins forever.",
+      "A fetch can be slow or fail outright, in a way a hardcoded value never can. That is not an edge case, it is the normal behavior of a network.",
   },
   {
     icon: Signal,
-    title: "Works on your machine",
+    title: "Staying current",
     description:
-      "It is instant every time you test it, because you test it on fast wifi sitting next to the router. Then a real user opens it on a moving train and it falls apart. The network is the one part of your app you do not control.",
+      "Data on a server keeps changing after the app is installed. Fetching it is the only way what a user sees stays true to what is actually there.",
   },
 ];
 
@@ -35,7 +35,7 @@ export default function ApiCallsPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is an API call?</SectionLabel>
         <p>
           Open a weather app and it shows 14°C for your city. That number was
@@ -50,7 +50,7 @@ export default function ApiCallsPage() {
           server and gets fetched. The frontend sends a request over the network
           (the same kind of request your browser makes when it loads a page),
           the server does its work, and it sends back a response, usually as{" "}
-          <span className="text-body italic">JSON</span>, a plain-text format
+          <span className="text-strong italic">JSON</span>, a plain-text format
           for structured data that JavaScript can read straight into an object.
           The browser has a built-in function for making that request:{" "}
           <code className="text-code">fetch()</code>. You give it a URL, it
@@ -69,7 +69,7 @@ export default function ApiCallsPage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Almost every real app runs on data it fetches. Open a social feed and
@@ -83,19 +83,18 @@ export default function ApiCallsPage() {
           you do not control and comes back later, or slowly, or not at all. So
           a screen that fetches data is really four screens: before the request,
           during the wait, on success, and on failure. Beginners build the third
-          one and forget the other three, and the gaps below are what users hit
-          first.
+          one and forget the other three.
         </p>
         <ProblemCards problems={problems} />
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>The four request methods</SectionLabel>
         <p>
           Every API call carries a{" "}
-          <span className="text-body italic">method</span>: one word that tells
-          the server what you want done. Four of them cover almost everything
-          you will do:
+          <span className="text-strong italic">method</span>: one word that
+          tells the server what you want done. Four of them cover almost
+          everything you will do:
         </p>
         <ul className="list-inside list-disc space-y-1.5">
           <li>
@@ -126,7 +125,7 @@ export default function ApiCallsPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-subtle mb-4 text-sm">
+        <p className="mb-4">
           This demo fetches a Pokémon by name or ID from{" "}
           <a
             href="https://pokeapi.co"
@@ -135,6 +134,7 @@ export default function ApiCallsPage() {
             className="hover:text-strong underline underline-offset-2 transition-colors"
           >
             PokéAPI
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           , a free public API with no sign-up. Before you fetch: which of the
           four states (idle, loading, success, error) is on screen right now,
@@ -142,8 +142,8 @@ export default function ApiCallsPage() {
           exist?
         </p>
         <ApiDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Fetch <code className="text-code">pikachu</code>, then fetch{" "}
             <code className="text-code">notapokemon</code>. Which of the four
@@ -163,11 +163,11 @@ export default function ApiCallsPage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Type a name or ID and hit Fetch. Flip on{" "}
-          <span className="text-body italic">Simulate Slow Network</span> to
+          <span className="text-strong italic">Simulate Slow Network</span> to
           stretch the loading state long enough to actually watch it, and use
           the reset icon to drop back to idle. Two things move together: the
           line under the search bar says in plain words what is happening, and
@@ -189,7 +189,7 @@ export default function ApiCallsPage() {
         </p>
         <p>
           The URL the inspector shows is an{" "}
-          <span className="text-body italic">endpoint</span>, an address that
+          <span className="text-strong italic">endpoint</span>, an address that
           names one thing on the server:{" "}
           <code className="text-code">/pokemon/pikachu</code> returns Pikachu’s
           stats, <code className="text-code">/users/42</code> returns user #42.

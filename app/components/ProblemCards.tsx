@@ -20,7 +20,10 @@ export default function ProblemCards({
 }: ProblemCardsProps) {
   return (
     <div
-      className={cn("!mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3", className)}
+      className={cn(
+        "!mt-4 grid grid-cols-1 gap-3 font-sans leading-normal sm:grid-cols-3",
+        className,
+      )}
     >
       {problems.map(({ icon: Icon, title, description }) => (
         <Card key={title} className="space-y-2 sm:p-5">

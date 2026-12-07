@@ -4,7 +4,7 @@ import { cn } from "@/app/lib/cn";
 
 const variants = {
   solid:
-    "bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 hover:bg-zinc-700 dark:hover:bg-zinc-300",
+    "bg-zinc-900 dark:bg-zinc-100 text-zinc-50 dark:text-zinc-900 hover:bg-zinc-700 dark:hover:bg-zinc-300",
   outline:
     "border border-zinc-300 dark:border-zinc-700 text-body hover:bg-inset",
   ghost: "text-muted hover:bg-inset hover:text-strong",
@@ -39,6 +39,7 @@ export default function Button({
           rel="noopener noreferrer"
         >
           {children}
+          <span className="sr-only"> (opens in new tab)</span>
         </a>
       );
     }

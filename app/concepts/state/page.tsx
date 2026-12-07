@@ -10,20 +10,21 @@ import ProblemCards from "@/app/components/ProblemCards";
 const problems = [
   {
     icon: MousePointerClick,
-    title: "Miss the fourth spot",
+    title: "One source of truth",
     description:
-      "You update a display name where the profile shows it, then in the nav, then the welcome toast. You miss the fourth spot, and it's the one the user is staring at.",
+      "Without state, every place data appears on screen has to be updated by hand, and any place you forget drifts out of sync with the rest.",
   },
   {
     icon: AlertCircle,
-    title: "Stale UI",
-    description: "The data says the cart is empty; the badge still shows 3.",
+    title: "Stays in sync",
+    description:
+      "State guarantees the screen reflects the current data, closing off the most common UI bug: a display showing something the data no longer says.",
   },
   {
     icon: Workflow,
-    title: "Tangled logic",
+    title: "Manageable complexity",
     description:
-      "A signup form starts simple. Then come password rules, a confirm field that has to match, an error under each input, a submit that only enables once all of it passes. Wire that by hand and every new rule threatens the last one.",
+      "The more interactive pieces a UI has, the more they can affect each other. State is what keeps that from turning into a knot of manual updates.",
   },
 ];
 
@@ -35,14 +36,14 @@ export default function StatePage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is state?</SectionLabel>
         <p>
           State is data that changes over time. A plain HTML page is static: its
           content is baked in and never moves. State is what makes a UI{" "}
-          <em className="text-body">interactive</em>, the value behind a counter
-          that climbs, a menu that knows whether it is open, a text field that
-          updates as you type.
+          <em className="text-strong">interactive</em>, the value behind a
+          counter that climbs, a menu that knows whether it is open, a text
+          field that updates as you type.
         </p>
         <p>
           In frameworks like React, state is a special kind of variable. When
@@ -57,7 +58,7 @@ export default function StatePage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without state, keeping the screen current means finding the right DOM
@@ -77,15 +78,15 @@ export default function StatePage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="mb-4">
           Before you touch it: clear the name field completely. What do you
           think the inspector shows for <code className="text-code">name</code>,
           and what does the card render in its place? Edit the name, toggle
           Follow, and tap the heart, then check the panel on the right.
         </p>
         <StateDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Type a number like <code className="text-code">42</code> into the
             name field, then read the inspector. Does{" "}
@@ -109,7 +110,7 @@ export default function StatePage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           The profile card is driven by three pieces of state. Edit the name,

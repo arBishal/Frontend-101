@@ -101,10 +101,10 @@ app/
     ui/                       # Reusable primitives (Button, Card, CodeBlock, ...)
     ThemeProvider.tsx         # Dark/light theme state (localStorage + system)
     ThemeToggleButton.tsx     # Reusable sun/moon toggle button
-    ThemeToggleFloat.tsx      # Floating scroll-aware theme toggle
     Navbar.tsx / Footer.tsx   # Chrome
     ConceptSidebar.tsx        # Concept page sidebar
     ConceptNav.tsx            # Prev/next concept navigation
+    ConceptToc.tsx            # Concept page "on this page" rail
     ConceptHeader.tsx         # Concept page title + subtitle
     ProblemCards.tsx          # "Why it matters" problem-card grid
   concepts/

@@ -20,7 +20,7 @@ export default function SeeTheDiffPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="mb-4">
           Below is the same todo list built twice: once in vanilla JavaScript,
           once in React. The live list is at the top; under it, the two
           implementations sit side by side (tabbed on narrow screens). Before
@@ -29,7 +29,7 @@ export default function SeeTheDiffPage() {
         <FrameworkDemo />
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What to notice</SectionLabel>
         <p>
           The live demo is the same in both worlds: a todo list you can add to,
@@ -51,8 +51,8 @@ export default function SeeTheDiffPage() {
         <p>
           Same behavior, less than half the hand-written wiring, and that gap
           only widens as the UI grows. The framework lets you spend your
-          attention on <em className="text-body">what</em> to show instead of{" "}
-          <em className="text-body">how</em> to update the page.
+          attention on <em className="text-strong">what</em> to show instead of{" "}
+          <em className="text-strong">how</em> to update the page.
         </p>
         <Link
           href="/concepts/frameworks/landscape"

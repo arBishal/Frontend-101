@@ -10,21 +10,21 @@ import ProblemCards from "@/app/components/ProblemCards";
 const problems = [
   {
     icon: Copy,
-    title: "Edit it eight times",
+    title: "Duplication cost",
     description:
-      "Ship a copy-pasted card in eight places, then get asked to add one line of text to it. That is eight separate edits, and eight chances to fat-finger one.",
+      "Copy-pasted UI means every future change has to be repeated in every copy, and any copy you miss keeps showing the old version.",
   },
   {
     icon: TriangleAlert,
-    title: "The one you missed",
+    title: "Design consistency",
     description:
-      "The single copy you forget renders last month's design right next to this month's.",
+      "A shared library of components is what keeps a product looking and behaving like one thing instead of a pile of near-identical variations.",
   },
   {
     icon: Package,
-    title: "Rebuilt from scratch",
+    title: "Reuse",
     description:
-      "New features should start from pieces you already trust. Without a shared library, each one rebuilds its own modal from scratch, and the tenth still carries bugs the first nine already fixed.",
+      "New features move faster when they start from pieces that already exist and already work, instead of being rebuilt from scratch.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function ComponentsPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is a component?</SectionLabel>
         <p>
           A component is a self-contained, reusable piece of UI. Instead of
@@ -47,10 +47,10 @@ export default function ComponentsPage() {
         </p>
         <p>
           Think of components like LEGO bricks, but notice{" "}
-          <em className="text-body">why</em> they snap together. It is the stud,
-          one standardized bump every brick agrees on, so a piece from one set
-          fits a piece from another. A component’s{" "}
-          <span className="text-body italic">props</span> are that stud: the
+          <em className="text-strong">why</em> they snap together. It is the
+          stud, one standardized bump every brick agrees on, so a piece from one
+          set fits a piece from another. A component’s{" "}
+          <span className="text-strong italic">props</span> are that stud: the
           small, agreed-on set of inputs it accepts. Anything can use the
           component by supplying those inputs, without knowing a thing about
           what is inside it.
@@ -64,7 +64,7 @@ export default function ComponentsPage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Picture styling a Submit button forty times across an app by hand. A
@@ -86,7 +86,7 @@ export default function ComponentsPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="mb-4">
           Before you touch it: if you switch{" "}
           <code className="text-code">border-radius</code> to pill, how many of
           the three buttons change, and how many CSS rules does it take? Toggle{" "}
@@ -94,8 +94,8 @@ export default function ComponentsPage() {
           shared style, then read the two code panels.
         </p>
         <ComponentDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Set border-radius to square. The three buttons carry different
             variants and labels, so why does this one edit reshape all of them
@@ -113,7 +113,7 @@ export default function ComponentsPage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Toggle <code className="text-code">disabled</code> on any row of the

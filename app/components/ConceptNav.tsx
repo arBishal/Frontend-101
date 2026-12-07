@@ -16,25 +16,32 @@ export default function ConceptNav() {
     currentIndex < concepts.length - 1 ? concepts[currentIndex + 1] : null;
 
   return (
-    <div className="flex items-center justify-between pt-6">
+    <div className="grid grid-cols-3 items-center pt-6 font-sans lg:pt-8">
       {prev ? (
         <Link
           href={`/concepts/${prev.slug}`}
-          className="text-muted hover:text-strong flex items-center gap-2 text-sm transition-colors"
+          className="text-muted hover:text-strong flex items-center gap-2 justify-self-start text-sm transition-colors"
         >
-          <ArrowLeft className="size-4" />
+          <ArrowLeft className="size-4 shrink-0" />
           <span>{prev.title}</span>
         </Link>
+      ) : (
+        <span />
+      )}
+      {currentIndex >= 0 ? (
+        <span className="text-subtle justify-self-center text-xs tabular-nums">
+          {currentIndex + 1} / {concepts.length}
+        </span>
       ) : (
         <span />
       )}
       {next ? (
         <Link
           href={`/concepts/${next.slug}`}
-          className="text-muted hover:text-strong flex items-center gap-2 text-sm transition-colors"
+          className="text-muted hover:text-strong flex items-center gap-2 justify-self-end text-sm transition-colors"
         >
           <span>{next.title}</span>
-          <ArrowRight className="size-4" />
+          <ArrowRight className="size-4 shrink-0" />
         </Link>
       ) : (
         <span />

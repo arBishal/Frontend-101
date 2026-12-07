@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 import { Monitor, Tablet, Smartphone } from "lucide-react";
 import Button from "@/app/components/ui/Button";
-import { useResizable } from "@/app/lib/useResizable";
+import { useResizable } from "@/app/hooks/useResizable";
 import { cn } from "@/app/lib/cn";
 
 const PRESETS = [
@@ -77,7 +77,7 @@ export default function ResponsiveDemo() {
   const activePreset = getActivePreset();
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-6 font-sans leading-normal">
       {/* Controls */}
       <div className="flex flex-col gap-3 sm:flex-row">
         {PRESETS.map(({ label, icon: Icon, range, width: presetWidth }) => (

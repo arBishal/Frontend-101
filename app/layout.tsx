@@ -1,19 +1,24 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import {
+  Atkinson_Hyperlegible_Next,
+  Atkinson_Hyperlegible_Mono,
+} from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import ThemeProvider from "@/app/components/ThemeProvider";
-import ThemeToggleFloat from "@/app/components/ThemeToggleFloat";
 import { cn } from "@/app/lib/cn";
 import { BASE_URL } from "@/app/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Atkinson Hyperlegible Next is the Braille Institute's legibility-optimized
+// face; it carries both UI and long-form reading across the site. Variable,
+// so full weights. Atkinson Hyperlegible Mono covers code and data.
+const atkinsonSans = Atkinson_Hyperlegible_Next({
+  variable: "--font-atkinson",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const atkinsonMono = Atkinson_Hyperlegible_Mono({
+  variable: "--font-atkinson-mono",
   subsets: ["latin"],
 });
 
@@ -46,9 +51,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={cn(
-        geistSans.variable,
-        geistMono.variable,
+        atkinsonSans.variable,
+        atkinsonMono.variable,
         "h-full antialiased",
       )}
       suppressHydrationWarning
@@ -57,10 +63,13 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col">
-        <ThemeProvider>
-          {children}
-          <ThemeToggleFloat />
-        </ThemeProvider>
+        <a
+          href="#main-content"
+          className="focus:bg-surface focus:text-strong focus:border-default sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded focus:border focus:px-4 focus:py-2"
+        >
+          Skip to content
+        </a>
+        <ThemeProvider>{children}</ThemeProvider>
         <Analytics />
       </body>
     </html>

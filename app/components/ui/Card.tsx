@@ -24,6 +24,7 @@ export default function Card({
           rel="noopener noreferrer"
         >
           {children}
+          <span className="sr-only"> (opens in new tab)</span>
         </a>
       );
     }

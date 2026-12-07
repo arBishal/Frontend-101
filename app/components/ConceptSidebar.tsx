@@ -54,6 +54,7 @@ function SidebarItem({
         <Link
           href={href}
           title={concept.title}
+          aria-current={pathname === href ? "page" : undefined}
           className="flex min-h-5 min-w-0 flex-1 items-center gap-3"
         >
           <Icon className="size-4 shrink-0" />
@@ -99,6 +100,7 @@ function SidebarItem({
               <Link
                 key={child.slug}
                 href={childHref}
+                aria-current={isChildActive ? "page" : undefined}
                 className={cn(
                   "rounded px-2.5 py-1.5 text-sm transition-colors lg:text-base",
                   isChildActive
@@ -135,11 +137,11 @@ export default function ConceptSidebar() {
   }
 
   return (
-    <aside className="border-default sticky top-0 z-10 h-screen w-14 shrink-0 overflow-visible border-r lg:w-64">
+    <aside className="border-default top-bar h-body sticky z-10 w-14 shrink-0 overflow-visible border-r lg:w-64">
       {/* Mobile overlay panel */}
       {mobileExpanded && (
         <div className="bg-surface border-default absolute top-0 left-0 z-20 h-full w-48 border-r lg:hidden">
-          <nav className="flex flex-col px-2 py-6">
+          <nav id="concept-nav" className="flex flex-col px-2 py-6">
             {concepts.map((concept) => (
               <SidebarItem
                 key={concept.slug}
@@ -154,8 +156,13 @@ export default function ConceptSidebar() {
         </div>
       )}
 
-      {/* Icon-only nav (mobile) / full nav (desktop) */}
-      <nav className="flex flex-col px-2 py-6 lg:px-6 lg:py-6">
+      {/* Icon-only nav (mobile) / full nav (desktop). While the mobile overlay
+          is open its links are duplicated here, so mark this rail inert to keep
+          them out of tab order and the accessibility tree. */}
+      <nav
+        inert={mobileExpanded}
+        className="flex flex-col px-2 py-6 lg:px-6 lg:py-6"
+      >
         {concepts.map((concept) => (
           <SidebarItem
             key={concept.slug}
@@ -172,8 +179,10 @@ export default function ConceptSidebar() {
       <button
         onClick={() => setMobileExpanded((v) => !v)}
         aria-label={mobileExpanded ? "Collapse sidebar" : "Expand sidebar"}
+        aria-expanded={mobileExpanded}
+        aria-controls="concept-nav"
         className={cn(
-          "border-default absolute top-1/2 z-50 flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border bg-white text-zinc-400 shadow-sm transition-all duration-200 hover:text-zinc-600 lg:hidden dark:bg-zinc-900 dark:hover:text-zinc-300",
+          "border-default absolute top-1/2 z-50 flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border bg-zinc-50 text-zinc-400 shadow-sm transition-all duration-200 hover:text-zinc-600 lg:hidden dark:bg-zinc-900 dark:hover:text-zinc-300",
           mobileExpanded ? "left-48" : "left-14",
         )}
       >
