@@ -8,8 +8,8 @@ import { cn } from "@/app/lib/cn";
 
 const PRESETS = [
   { label: "Mobile", icon: Smartphone, range: "< 512px", width: 320 },
-  { label: "Tablet", icon: Tablet, range: "512 - 895px", width: 640 },
-  { label: "Desktop", icon: Monitor, range: "896px+", width: Infinity },
+  { label: "Tablet", icon: Tablet, range: "512 - 767px", width: 640 },
+  { label: "Desktop", icon: Monitor, range: "768px+", width: Infinity },
 ] as const;
 
 const MIN_WIDTH = 280;
@@ -69,7 +69,7 @@ export default function ResponsiveDemo() {
 
   function getActivePreset() {
     const w = width ?? maxWidth;
-    if (w >= 896) return "Desktop";
+    if (w >= 768) return "Desktop";
     if (w >= 512) return "Tablet";
     return "Mobile";
   }
@@ -137,7 +137,7 @@ export default function ResponsiveDemo() {
             </div>
 
             {/* Mock cards — 1 / 2 / 3 columns driven by container width */}
-            <div className="grid grid-cols-1 gap-3 @lg:grid-cols-2 @4xl:grid-cols-3">
+            <div className="grid grid-cols-1 gap-3 @lg:grid-cols-2 @3xl:grid-cols-3">
               {[1, 2, 3, 4, 5, 6].map((i) => (
                 <div key={i} className="bg-inset space-y-2.5 rounded-lg p-4">
                   <div className="h-2.5 w-14 rounded-full bg-zinc-400 dark:bg-zinc-600" />
