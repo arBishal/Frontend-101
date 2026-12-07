@@ -5,7 +5,6 @@ import {
 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import ThemeProvider from "@/app/components/ThemeProvider";
-import ThemeToggleFloat from "@/app/components/ThemeToggleFloat";
 import { cn } from "@/app/lib/cn";
 import { BASE_URL } from "@/app/lib/site";
 import "./globals.css";
@@ -52,6 +51,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={cn(
         atkinsonSans.variable,
         atkinsonMono.variable,
@@ -69,10 +69,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <ThemeProvider>
-          {children}
-          <ThemeToggleFloat />
-        </ThemeProvider>
+        <ThemeProvider>{children}</ThemeProvider>
         <Analytics />
       </body>
     </html>

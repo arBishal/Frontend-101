@@ -26,33 +26,39 @@ Common uses: lazy-loading images, infinite scroll, scroll-triggered animations, 
 
 ## How we use it in our project
 
-`app/components/ThemeToggleFloat.tsx` uses it to decide when the **floating** theme toggle should appear. The navbar already contains a theme toggle; the floating one is only needed once the navbar scrolls out of view.
+`app/components/ConceptToc.tsx` uses it for **scroll-spy**: the "on this page" rail highlights whichever section heading is currently near the top of the viewport as you read down a concept page.
 
 ```js
 useEffect(() => {
-  const nav = document.querySelector("nav");
-  if (!nav) return;
-  const observer = new IntersectionObserver(([entry]) =>
-    setAtNav(entry.isIntersecting),
+  if (headings.length === 0) return;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const topMost = entries
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+      if (topMost) setActiveId(topMost.target.id);
+    },
+    // Trip the active state once a heading reaches the upper third.
+    { rootMargin: "0px 0px -66% 0px" },
   );
-  observer.observe(nav);
-  return () => {
-    observer.disconnect();
-    setAtNav(false);
-  };
-}, [pathname]);
+  headings.forEach(({ id }) => {
+    const el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+  return () => observer.disconnect();
+}, [headings]);
 ```
 
-- It observes the page's `<nav>`.
-- `entry.isIntersecting` is `true` while the navbar is on screen, `false` once scrolled past. We store that in `atNav`.
-- The floating button hides itself (`opacity-0 pointer-events-none`, plus `aria-hidden` and `tabIndex={-1}` so it is skipped by screen readers and keyboard) while `atNav` is `true`, and fades in when the navbar leaves the viewport.
+- It observes every section heading on the page.
+- Among the headings currently intersecting, it picks the topmost one and marks it active (`setActiveId`), which the rail renders with highlighted text.
+- The `rootMargin` of `0px 0px -66% 0px` pulls the viewport's bottom edge up by 66%, so a heading only counts as "active" once it reaches the upper third of the screen, which feels right while reading.
 
-Net effect: the floating toggle shows up exactly when the "real" toggle in the navbar is no longer reachable.
+Net effect: the rail's highlight tracks your reading position down the page.
 
 ### Two details worth remembering
 
-- **Cleanup.** The effect returns `observer.disconnect()` so the observer stops when the component unmounts. Without it we would leak an observer on every mount.
-- **Re-query on navigation.** The effect depends on `pathname` and re-runs `document.querySelector("nav")` on route change, because navigating swaps the DOM and the old `<nav>` node would be stale.
+- **Cleanup.** The effect returns `observer.disconnect()` so the observer stops when the component unmounts or the effect re-runs. Without it we would leak an observer each time.
+- **Re-observe when the content changes.** The effect depends on the derived `headings`, which are re-read from the DOM on navigation, so the observer always targets the current page's headings instead of stale nodes.
 
 ## API notes
 

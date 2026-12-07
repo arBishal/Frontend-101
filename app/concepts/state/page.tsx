@@ -36,7 +36,7 @@ export default function StatePage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is state?</SectionLabel>
         <p>
           State is data that changes over time. A plain HTML page is static: its
@@ -58,7 +58,7 @@ export default function StatePage() {
         </p>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without state, keeping the screen current means finding the right DOM
@@ -78,7 +78,7 @@ export default function StatePage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-body mb-4">
+        <p className="mb-4">
           Before you touch it: clear the name field completely. What do you
           think the inspector shows for <code className="text-code">name</code>,
           and what does the card render in its place? Edit the name, toggle
@@ -86,7 +86,7 @@ export default function StatePage() {
         </p>
         <StateDemo />
         <p className="text-strong mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-body list-inside list-disc space-y-1.5">
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Type a number like <code className="text-code">42</code> into the
             name field, then read the inspector. Does{" "}
@@ -110,7 +110,7 @@ export default function StatePage() {
         </ul>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           The profile card is driven by three pieces of state. Edit the name,

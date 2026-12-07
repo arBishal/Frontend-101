@@ -141,6 +141,7 @@ export default function LandscapePage() {
                     </span>
                   ))}
                 </div>
+                <span className="sr-only"> (opens in new tab)</span>
               </a>
             ),
           )}
@@ -154,7 +155,7 @@ export default function LandscapePage() {
         Next.js) are built on.
       </p>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Which one should you pick?</SectionLabel>
         <p>
           The best framework is the one your team knows and your project needs.

@@ -1,3 +1,5 @@
+import ThemeToggleButton from "@/app/components/ThemeToggleButton";
+
 export default function Footer() {
   return (
     <footer className="border-default border-t px-6 py-6 lg:px-8">
@@ -8,14 +10,7 @@ export default function Footer() {
         </p>
         <div className="flex items-center gap-4">
           <span>&copy; {new Date().getFullYear()} &middot; MIT License</span>
-          <a
-            href="https://github.com/arBishal/Frontend-101/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-body transition-colors"
-          >
-            Found an issue?
-          </a>
+          <ThemeToggleButton className="hover:bg-inset rounded p-1.5" />
         </div>
       </div>
     </footer>

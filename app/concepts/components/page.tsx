@@ -36,7 +36,7 @@ export default function ComponentsPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is a component?</SectionLabel>
         <p>
           A component is a self-contained, reusable piece of UI. Instead of
@@ -64,7 +64,7 @@ export default function ComponentsPage() {
         </p>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Picture styling a Submit button forty times across an app by hand. A
@@ -86,7 +86,7 @@ export default function ComponentsPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-body mb-4">
+        <p className="mb-4">
           Before you touch it: if you switch{" "}
           <code className="text-code">border-radius</code> to pill, how many of
           the three buttons change, and how many CSS rules does it take? Toggle{" "}
@@ -95,7 +95,7 @@ export default function ComponentsPage() {
         </p>
         <ComponentDemo />
         <p className="text-strong mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-body list-inside list-disc space-y-1.5">
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Set border-radius to square. The three buttons carry different
             variants and labels, so why does this one edit reshape all of them
@@ -113,7 +113,7 @@ export default function ComponentsPage() {
         </ul>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Toggle <code className="text-code">disabled</code> on any row of the

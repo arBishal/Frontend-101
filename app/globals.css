@@ -4,29 +4,40 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fafafa; /* zinc-50 */
+  --foreground: #09090b; /* zinc-950 — max-contrast prose */
 
   /* Semantic chrome tokens — light. Each flips in .dark below, so utilities
      (text-strong, border-default, bg-inset…) need no dark: variant. */
-  --fg-strong: #18181b; /* zinc-900 */
+  --fg-strong: #09090b; /* zinc-950 */
   --fg-body: #3f3f46; /* zinc-700 */
   --fg-muted: #52525b; /* zinc-600 */
   --fg-subtle: #71717a; /* zinc-500 */
   --fg-code: #27272a; /* zinc-800 — inline <code> */
   --border: #e4e4e7; /* zinc-200 */
-  --surface: #ffffff; /* white  */
-  --raised: #fafafa; /* zinc-50 */
-  --inset: #f4f4f5; /* zinc-100 */
+  --surface: #fafafa; /* zinc-50 — matches background */
+  --raised: #f4f4f5; /* zinc-100 */
+  --inset: #e4e4e7; /* zinc-200 */
   --header: #e4e4e7; /* zinc-200 — panel/tab header fill */
   --focus-ring: #71717a; /* zinc-500 */
+
+  /* Nav and footer share this height; the content rails fill the rest of the
+     viewport (100dvh - --bar-h), so nav+body or body+footer each equal a
+     screen. Bumped at lg to match the taller nav/footer there. */
+  --bar-h: 3.5rem;
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --bar-h: 4rem;
+  }
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --background: #09090b; /* zinc-950 */
+  --foreground: #fafafa; /* zinc-50 — max-contrast prose */
 
-  --fg-strong: #fafafa; /* zinc-50  */
+  --fg-strong: #fafafa; /* zinc-50 */
   --fg-body: #d4d4d8; /* zinc-300 */
   --fg-muted: #a1a1aa; /* zinc-400 */
   --fg-subtle: #a1a1aa; /* zinc-400 */
@@ -61,6 +72,12 @@
   --color-header: var(--header);
 }
 
+html {
+  /* Smooth in-page anchor jumps (section links). The prefers-reduced-motion
+     block below resets this to auto. */
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -87,6 +104,17 @@ body {
   [role="button"]:not(:disabled) {
     cursor: pointer;
   }
+}
+
+/* Shared nav/footer height and the rail height derived from it. */
+@utility h-bar {
+  height: var(--bar-h);
+}
+@utility top-bar {
+  top: var(--bar-h);
+}
+@utility h-body {
+  height: calc(100dvh - var(--bar-h));
 }
 
 @utility animate-fade-in-up {

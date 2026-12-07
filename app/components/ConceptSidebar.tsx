@@ -137,7 +137,7 @@ export default function ConceptSidebar() {
   }
 
   return (
-    <aside className="border-default sticky top-0 z-10 h-screen w-14 shrink-0 overflow-visible border-r lg:w-64">
+    <aside className="border-default sticky top-bar h-body z-10 w-14 shrink-0 overflow-visible border-r lg:w-64">
       {/* Mobile overlay panel */}
       {mobileExpanded && (
         <div className="bg-surface border-default absolute top-0 left-0 z-20 h-full w-48 border-r lg:hidden">
@@ -182,7 +182,7 @@ export default function ConceptSidebar() {
         aria-expanded={mobileExpanded}
         aria-controls="concept-nav"
         className={cn(
-          "border-default absolute top-1/2 z-50 flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border bg-white text-zinc-400 shadow-sm transition-all duration-200 hover:text-zinc-600 lg:hidden dark:bg-zinc-900 dark:hover:text-zinc-300",
+          "border-default absolute top-1/2 z-50 flex size-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border bg-zinc-50 text-zinc-400 shadow-sm transition-all duration-200 hover:text-zinc-600 lg:hidden dark:bg-zinc-900 dark:hover:text-zinc-300",
           mobileExpanded ? "left-48" : "left-14",
         )}
       >

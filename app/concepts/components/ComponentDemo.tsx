@@ -9,7 +9,7 @@ import { cn } from "@/app/lib/cn";
 
 const variantStyles = {
   solid:
-    "bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 hover:enabled:bg-zinc-700 dark:hover:enabled:bg-zinc-300",
+    "bg-zinc-900 dark:bg-zinc-100 text-zinc-50 dark:text-zinc-900 hover:enabled:bg-zinc-700 dark:hover:enabled:bg-zinc-300",
   outline:
     "border border-zinc-300 dark:border-zinc-700 text-body hover:enabled:bg-zinc-100 dark:hover:enabled:bg-zinc-800",
   ghost:

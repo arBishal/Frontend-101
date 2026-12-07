@@ -46,7 +46,7 @@ export default function FrameworksPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is a framework?</SectionLabel>
         <p>
           Writing vanilla HTML and JavaScript is like giving a driver
@@ -64,7 +64,7 @@ export default function FrameworksPage() {
         </p>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without a framework, you create, update, and remove HTML elements by

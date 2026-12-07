@@ -35,7 +35,7 @@ export default function ApiCallsPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>What is an API call?</SectionLabel>
         <p>
           Open a weather app and it shows 14°C for your city. That number was
@@ -69,7 +69,7 @@ export default function ApiCallsPage() {
         </p>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Almost every real app runs on data it fetches. Open a social feed and
@@ -88,7 +88,7 @@ export default function ApiCallsPage() {
         <ProblemCards problems={problems} />
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>The four request methods</SectionLabel>
         <p>
           Every API call carries a{" "}
@@ -125,7 +125,7 @@ export default function ApiCallsPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-body mb-4">
+        <p className="mb-4">
           This demo fetches a Pokémon by name or ID from{" "}
           <a
             href="https://pokeapi.co"
@@ -134,6 +134,7 @@ export default function ApiCallsPage() {
             className="hover:text-strong underline underline-offset-2 transition-colors"
           >
             PokéAPI
+            <span className="sr-only"> (opens in new tab)</span>
           </a>
           , a free public API with no sign-up. Before you fetch: which of the
           four states (idle, loading, success, error) is on screen right now,
@@ -142,7 +143,7 @@ export default function ApiCallsPage() {
         </p>
         <ApiDemo />
         <p className="text-strong mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-body list-inside list-disc space-y-1.5">
+        <ul className="list-inside list-disc space-y-1.5">
           <li>
             Fetch <code className="text-code">pikachu</code>, then fetch{" "}
             <code className="text-code">notapokemon</code>. Which of the four
@@ -162,7 +163,7 @@ export default function ApiCallsPage() {
         </ul>
       </div>
 
-      <div className="text-body space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Type a name or ID and hit Fetch. Flip on{" "}

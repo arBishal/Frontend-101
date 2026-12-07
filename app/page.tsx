@@ -1,6 +1,7 @@
 import { Star, MessageSquarePlus, ArrowRight } from "lucide-react";
 import Button from "@/app/components/ui/Button";
 import Card from "@/app/components/ui/Card";
+import Footer from "@/app/components/Footer";
 import BrowserMockup from "@/app/BrowserMockup";
 import { concepts } from "@/app/lib/concepts";
 
@@ -43,11 +44,12 @@ async function getStarCount(): Promise<number | null> {
 export default async function Home() {
   const stars = await getStarCount();
   return (
-    <main
-      id="main-content"
-      tabIndex={-1}
-      className="flex min-h-screen flex-col items-center justify-center overflow-hidden px-6"
-    >
+    <>
+      <main
+        id="main-content"
+        tabIndex={-1}
+        className="flex min-h-screen flex-col items-center justify-center overflow-hidden px-6"
+      >
       {/* Dot grid background */}
       <div
         className="dot-grid dark:dot-grid-dark pointer-events-none absolute inset-0"
@@ -228,6 +230,8 @@ export default async function Home() {
           Open an issue on GitHub
         </Button>
       </div>
-    </main>
+      </main>
+      <Footer />
+    </>
   );
 }
