@@ -46,7 +46,7 @@ export default function FrameworksPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>What is a framework?</SectionLabel>
         <p>
           Writing vanilla HTML and JavaScript is like giving a driver
@@ -58,13 +58,13 @@ export default function FrameworksPage() {
           That is what a framework is: a pre-built foundation that handles the
           repetitive, error-prone parts of building a UI, from DOM updates to
           state management to routing. Instead of telling the browser{" "}
-          <em className="text-body">how</em> to change the page step by step,
-          you describe <em className="text-body">what</em> it should look like,
+          <em className="text-strong">how</em> to change the page step by step,
+          you describe <em className="text-strong">what</em> it should look like,
           and the framework works out the steps.
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without a framework, you create, update, and remove HTML elements by

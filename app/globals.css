@@ -40,8 +40,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-atkinson);
+  --font-mono: var(--font-atkinson-mono);
+  --font-reading: var(--font-atkinson);
   --text-xxs: 0.625rem;
 
   /* Chrome tokens → utilities: text-{strong,body,muted,subtle},
@@ -61,7 +62,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), sans-serif;
+  font-family: var(--font-atkinson), sans-serif;
 }
 
 /* Tailwind v4 Preflight no longer sets cursor: pointer on buttons (it matches

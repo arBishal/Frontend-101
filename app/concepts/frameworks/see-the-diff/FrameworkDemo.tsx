@@ -156,7 +156,7 @@ export default function FrameworkDemo() {
   const doneCount = todos.filter((t) => t.done).length;
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="font-sans flex flex-col gap-4 leading-normal">
       {/* Live demo */}
       <Card className="space-y-4 sm:p-5">
         <div className="flex items-center justify-between">

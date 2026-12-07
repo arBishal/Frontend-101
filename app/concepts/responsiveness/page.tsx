@@ -36,7 +36,7 @@ export default function ResponsivenessPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>What is responsive design?</SectionLabel>
         <p>
           You built a three-column dashboard that looks sharp on a 27-inch
@@ -49,7 +49,7 @@ export default function ResponsivenessPage() {
           is given. Instead of building a phone version and a desktop version,
           you write one set of HTML and CSS that reorganizes itself based on the
           space available. The core tool is the{" "}
-          <span className="text-body italic">breakpoint</span>: a CSS rule that
+          <span className="text-strong italic">breakpoint</span>: a CSS rule that
           says “once the screen is wider than X pixels, apply these styles.”
           Below that width a different set takes over. That is how a
           three-column grid collapses into a single-column stack without
@@ -64,7 +64,7 @@ export default function ResponsivenessPage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           More than half of all web traffic is on phones. A layout that only
@@ -81,14 +81,14 @@ export default function ResponsivenessPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="text-body mb-4">
           Before you drag: at what width do you think the three columns give up
           and drop to two? Grab the handle on the right edge, resize the
           preview, and find the pixel where it happens.
         </p>
         <ResponsiveDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="text-body list-inside list-disc space-y-1.5">
           <li>
             Drag from wide to narrow and watch the nav links vanish into a
             hamburger and the columns fold from three to two to one. Which
@@ -106,7 +106,7 @@ export default function ResponsivenessPage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Use the device buttons to snap to common sizes, or drag the handle on
@@ -133,7 +133,7 @@ export default function ResponsivenessPage() {
           the browser’s actual viewport (the visible area of the window), never
           an arbitrary box like the preview above. Since the whole point of this
           demo is a box you resize independently of your real window, it uses{" "}
-          <span className="text-body italic">container queries</span> instead:
+          <span className="text-strong italic">container queries</span> instead:
           the preview is marked as a container, and its layout responds to its
           own width. No JavaScript decides the columns; the CSS does. The
           breakpoints (512px and 896px) are Tailwind’s named container sizes.

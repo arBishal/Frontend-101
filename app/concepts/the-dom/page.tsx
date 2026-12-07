@@ -35,14 +35,14 @@ export default function TheDomPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>What is the DOM?</SectionLabel>
         <p>
           The DOM (Document Object Model) is the live tree of objects the
           browser builds from your HTML and holds in memory. When a page loads,
           the browser reads your markup once and turns it into a structure it
           can change on the fly. Every element becomes a{" "}
-          <em className="text-body">node</em>, an object in that tree, and the
+          <em className="text-strong">node</em>, an object in that tree, and the
           nesting in your HTML becomes parent-and-child links between nodes: a{" "}
           <code className="text-code">&lt;p&gt;</code> inside a{" "}
           <code className="text-code">&lt;div&gt;</code> is a child of that div
@@ -67,7 +67,7 @@ export default function TheDomPage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           The DOM is the bridge between your code and what a user sees on
@@ -86,7 +86,7 @@ export default function TheDomPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="text-body mb-4">
           Before you touch it: if you delete the{" "}
           <code className="text-code">&lt;div&gt;</code>, what happens to the{" "}
           <code className="text-code">&lt;p&gt;</code> and{" "}
@@ -95,8 +95,8 @@ export default function TheDomPage() {
           below compare the HTML you wrote against the live DOM.
         </p>
         <DomDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="text-body list-inside list-disc space-y-1.5">
           <li>
             Delete the <code className="text-code">&lt;div&gt;</code>. The live
             DOM drops it and everything nested inside, so why does the Source
@@ -116,7 +116,7 @@ export default function TheDomPage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           The tree on the left is the DOM. Click any node to open the inspector,

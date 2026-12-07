@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import {
+  Atkinson_Hyperlegible_Next,
+  Atkinson_Hyperlegible_Mono,
+} from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import ThemeProvider from "@/app/components/ThemeProvider";
 import ThemeToggleFloat from "@/app/components/ThemeToggleFloat";
@@ -7,13 +10,16 @@ import { cn } from "@/app/lib/cn";
 import { BASE_URL } from "@/app/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Atkinson Hyperlegible Next is the Braille Institute's legibility-optimized
+// face; it carries both UI and long-form reading across the site. Variable,
+// so full weights. Atkinson Hyperlegible Mono covers code and data.
+const atkinsonSans = Atkinson_Hyperlegible_Next({
+  variable: "--font-atkinson",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const atkinsonMono = Atkinson_Hyperlegible_Mono({
+  variable: "--font-atkinson-mono",
   subsets: ["latin"],
 });
 
@@ -47,8 +53,8 @@ export default function RootLayout({
     <html
       lang="en"
       className={cn(
-        geistSans.variable,
-        geistMono.variable,
+        atkinsonSans.variable,
+        atkinsonMono.variable,
         "h-full antialiased",
       )}
       suppressHydrationWarning

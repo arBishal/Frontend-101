@@ -1,4 +1,4 @@
-import { Star, MessageSquarePlus } from "lucide-react";
+import { Star, MessageSquarePlus, ArrowRight } from "lucide-react";
 import Button from "@/app/components/ui/Button";
 import Card from "@/app/components/ui/Card";
 import BrowserMockup from "@/app/BrowserMockup";
@@ -82,10 +82,10 @@ export default async function Home() {
           </Button>
           <Button
             href={`/concepts/${concepts[0].slug}`}
-            className="order-first justify-center sm:order-0"
+            className="group order-first justify-center sm:order-0"
           >
             Explore the demos
-            <span aria-hidden="true">&rarr;</span>
+            <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
           </Button>
         </div>
         {/* Hero visual */}

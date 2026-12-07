@@ -13,7 +13,7 @@ export default function ConceptsLayout({ children }: ConceptsLayoutProps) {
       <Navbar />
       <div className="flex flex-1">
         <ConceptSidebar />
-        <main className="flex min-w-0 flex-1 flex-col p-6 lg:p-8">
+        <main className="font-reading flex min-w-0 flex-1 flex-col p-6 leading-relaxed lg:p-8">
           <div className="flex-1">{children}</div>
           <ConceptNav />
         </main>

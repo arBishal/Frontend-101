@@ -394,7 +394,7 @@ export default function DomDemo() {
   }
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="font-sans flex flex-col gap-4 leading-normal">
       {/* Tree + Inspector */}
       <div className="flex flex-col gap-4 sm:flex-row">
         {/* Tree panel */}

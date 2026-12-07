@@ -36,11 +36,11 @@ export default function AccessibilityPage() {
     <div className="flex flex-col gap-8 text-sm lg:text-base">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>What is accessibility?</SectionLabel>
         <p>
           Accessibility (often shortened to{" "}
-          <span className="text-body italic">a11y</span>, for the a, then 11
+          <span className="text-strong italic">a11y</span>, for the a, then 11
           letters, then y) means everyone can use your UI, including people with
           disabilities. That covers someone navigating by keyboard instead of a
           mouse, someone using a screen reader to hear what is on screen, and
@@ -66,7 +66,7 @@ export default function AccessibilityPage() {
         </p>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           The WHO puts it around 15% of the world’s population, more than a
@@ -88,14 +88,14 @@ export default function AccessibilityPage() {
 
       <div>
         <SectionLabel className="mb-4">Interactive demo</SectionLabel>
-        <p className="text-muted mb-4">
+        <p className="text-body mb-4">
           Before you toggle anything: with every fix off, Tab through the form.
           Can you reach the Log In button? Make a guess, then try it, then start
           flipping the switches in the audit panel.
         </p>
         <AccessibilityDemo />
-        <p className="text-body mt-6 mb-2">Try breaking it:</p>
-        <ul className="text-muted list-inside list-disc space-y-1.5">
+        <p className="text-strong mt-6 mb-2">Try breaking it:</p>
+        <ul className="text-body list-inside list-disc space-y-1.5">
           <li>
             Turn alt text on and a green <code className="text-code">alt</code>{" "}
             badge appears on the logo; turn it off and it is gone. With it off,
@@ -115,7 +115,7 @@ export default function AccessibilityPage() {
         </ul>
       </div>
 
-      <div className="text-muted space-y-3 text-sm lg:text-base">
+      <div className="text-body space-y-3 text-sm lg:text-base">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Flip each switch in the Accessibility Audit and the form changes to

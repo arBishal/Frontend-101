@@ -32,7 +32,7 @@ export default function StateDemo() {
   const avatarSeed = useId();
 
   return (
-    <div className="flex flex-col gap-4 sm:flex-row">
+    <div className="font-sans flex flex-col gap-4 leading-normal sm:flex-row">
       {/* Profile Card */}
       <Card className="flex w-full items-center justify-center md:justify-between">
         {/* Avatar + Name + Follow + Heart */}
