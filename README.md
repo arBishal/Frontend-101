@@ -113,7 +113,7 @@ app/
     components/               # Components concept + demo
     state/                    # State concept + demo
     api-calls/                # API calls concept + demo
-    frameworks/               # Frameworks overview, landscape, and diff demo
+    frameworks/               # Frameworks concept + demo
     accessibility/            # Accessibility concept + demo
   lib/
     concepts.ts               # Concept registry (single source of truth)
