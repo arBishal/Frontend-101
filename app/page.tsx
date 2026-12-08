@@ -78,7 +78,7 @@ export default async function Home() {
             <Button
               variant="outline"
               href="https://github.com/arBishal/Frontend-101"
-              className="group/star justify-center"
+              className="group/star justify-center md:text-base"
             >
               {stars !== null && (
                 <span className="text-subtle tabular-nums">{stars}</span>
@@ -88,9 +88,9 @@ export default async function Home() {
             </Button>
             <Button
               href={`/concepts/${concepts[0].slug}`}
-              className="group order-first justify-center sm:order-0"
+              className="group order-first justify-center sm:order-0 md:text-base"
             >
-              Explore the concepts
+              Start exploring
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
             </Button>
           </div>

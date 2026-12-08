@@ -18,9 +18,8 @@ export default function ConceptsLayout({ children }: ConceptsLayoutProps) {
           tabIndex={-1}
           className="font-reading flex min-w-0 flex-1 flex-col p-6 leading-relaxed lg:p-8"
         >
-          {/* One shared, centered reading column: prose and demos align to the
-              same width and edges instead of mismatching. */}
-          <div className="mx-auto flex w-full max-w-3xl flex-1 flex-col">
+          {/* Content fills the available width between the rails. */}
+          <div className="flex w-full max-w-none flex-1 flex-col">
             <div className="flex-1">{children}</div>
             <ConceptNav />
           </div>

@@ -153,8 +153,10 @@ How it works (usage + debrief + reference bullets)
 Takeaway (one line)
 ```
 
-### Multi-page concepts
+### Long concepts
 
-A concept too large for one page splits into sub-pages — Frameworks is the precedent: Overview (What + Why), See the Difference (demo + debrief), Landscape (survey). The rule: **the What → Why → Demo → Debrief arc spans the concept, not each page.** Each sub-page carries its part of the arc and doesn't repeat sections a sibling already covered; the overview links forward, each sub-page links onward. Decide the split in the plan doc (which page owns What/Why, which owns the demo) so Pass 2 can check the arc is complete across the set rather than judging one page as incomplete.
+Concepts are single pages. A concept too large for one screen stays on one route and uses in-page sections instead: each `SectionLabel` becomes an entry in the right-hand table of contents, which tracks your scroll position, so the reader navigates within the page. The What → Why → Demo → Debrief arc runs straight down that one page in order. Frameworks is the precedent, it folds What/Why, a "See the difference" demo, and the landscape survey into a single page.
+
+Sub-pages (splitting one concept across multiple routes) are **deprecated**. The TOC rail now covers in-page navigation, so there's no reason to fragment a concept across routes.
 
 The skeleton is a default, not a law. Deviate when the concept demands it; record why in the plan doc so Pass 2 knows it was a choice, not drift.

@@ -103,9 +103,7 @@ This section preserves the instructor's audit of the eight pages shipped before 
 | **Responsiveness** | Breakpoint explanation; snap + free-drag demo | Subtitle is a demo instruction, should be a definition; "SEO Penalty" card is fear-based — replace with human cost (pinch-zoom, mis-tap, give up); de-dup stats |
 | **Components** | Progressive build (definition → analogy → props); Style Editor debrief | LEGO analogy is worn — extend it until it teaches (the standardized stud = the props interface) or replace; demo intro sentence duplicated in debrief |
 | **State** | **The model page** — concrete intro examples, debrief that actually debriefs ("a mini React DevTools") | Only the duplicated stat and the re-defining debrief opener |
-| **Frameworks — Overview** | Best prose on the site; "This entire site is built with Next.js" is the register to spread | Promote "take me to the airport" from paragraph three to the opening |
-| **See the Difference** | Demo-first pacing (earned: What/Why live on Overview); "What to notice" header | Add concrete line counts (~60 lines of bookkeeping vs ~15) |
-| **Landscape** | "There is no single best" honesty; React-is-a-library footnote | Philosophy strings are jargon soup ("virtual DOM, massive ecosystem") — rewrite as beginner-usable differentiators; add a "last reviewed" date (decays fastest) |
+| **Frameworks** (single page: What/Why → "See the difference" demo → landscape) | Best prose on the site ("This entire site is built with Next.js" is the register to spread); demo-first pacing for the "See the difference" section; "There is no single best" honesty; React-is-a-library footnote | Promote "take me to the airport" to the opening; add concrete line counts (~60 lines of bookkeeping vs ~15); landscape philosophy strings are jargon soup ("virtual DOM, massive ecosystem") — rewrite as beginner-usable differentiators; add a "last reviewed" date (decays fastest) |
 
 ### 7.4 Refactor order (impact per hour)
 
@@ -115,4 +113,4 @@ This section preserves the instructor's audit of the eight pages shipped before 
 4. Openings pass across all pages (Frameworks just needs its airport line promoted)
 5. Cards-to-vignettes, one page at a time (State first — closest to done)
 6. Prediction prompts + break-it challenges (fold into IMPROVEMENTS §5 "Try it yourself" work)
-7. Landscape philosophy strings (small, isolated, do whenever touched)
+7. Frameworks landscape philosophy strings (small, isolated, do whenever touched)
