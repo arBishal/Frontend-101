@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.1](https://github.com/arBishal/Frontend-101/compare/v1.1.0...v1.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* align responsiveness demo breakpoints with desktop at 768 ([fb975c3](https://github.com/arBishal/Frontend-101/commit/fb975c39affbb773f7c0c3ae3181674e432b548a))
+* enlarge landing CTA text at md and up ([fb1ba45](https://github.com/arBishal/Frontend-101/commit/fb1ba450d640b246f3e4a0b49eef3c9db07f9362))
+* merge frameworks sub-pages into one concept ([57501e7](https://github.com/arBishal/Frontend-101/commit/57501e744165c8a4107be2ad784c85953e498367))
+* render toc immediately on client-side navigation ([07d5519](https://github.com/arBishal/Frontend-101/commit/07d55193c2868cebe0042513836a42864328a7ee))
+* stretch concept content to the available width ([ebc7a81](https://github.com/arBishal/Frontend-101/commit/ebc7a816beaf479d9c53fe3bf3387ee4feb2b6b2))
+
 ## [1.1.0](https://github.com/arBishal/Frontend-101/compare/v1.0.1...v1.1.0) (2026-12-07)
 
 
