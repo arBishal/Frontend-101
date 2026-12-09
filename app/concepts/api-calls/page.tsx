@@ -35,7 +35,7 @@ export default function ApiCallsPage() {
     <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-base lg:text-lg">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>What is an API call?</SectionLabel>
         <p>
           Open a weather app and it shows 14°C for your city. That number was
@@ -69,7 +69,7 @@ export default function ApiCallsPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-base lg:text-lg">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Almost every real app runs on data it fetches. Open a social feed and
@@ -88,7 +88,7 @@ export default function ApiCallsPage() {
         <ProblemCards problems={problems} />
       </div>
 
-      <div className="space-y-3 text-base lg:text-lg">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>The four request methods</SectionLabel>
         <p>
           Every API call carries a{" "}
@@ -163,7 +163,7 @@ export default function ApiCallsPage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-base lg:text-lg">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Type a name or ID and hit Fetch. Flip on{" "}
