@@ -30,7 +30,7 @@ export default function SectionLabel({
       id={id}
       data-toc={id ? "" : undefined}
       className={cn(
-        "text-strong flex gap-3 text-lg font-semibold lg:text-xl",
+        "text-strong flex gap-3 text-xl font-semibold lg:text-2xl",
         id && "group scroll-mt-20",
         className,
       )}

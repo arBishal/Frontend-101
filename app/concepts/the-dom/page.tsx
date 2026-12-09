@@ -32,10 +32,10 @@ const concept = getConcept("the-dom");
 
 export default function TheDomPage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>What is the DOM?</SectionLabel>
         <p>
           The DOM (Document Object Model) is the live tree of objects the
@@ -67,7 +67,7 @@ export default function TheDomPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           The DOM is the bridge between your code and what a user sees on
@@ -116,7 +116,7 @@ export default function TheDomPage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           The tree on the left is the DOM. Click any node to open the inspector,

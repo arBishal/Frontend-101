@@ -33,10 +33,10 @@ const concept = getConcept("accessibility");
 
 export default function AccessibilityPage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>What is accessibility?</SectionLabel>
         <p>
           Accessibility (often shortened to{" "}
@@ -66,7 +66,7 @@ export default function AccessibilityPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           The WHO puts it around 15% of the world’s population, more than a
@@ -115,7 +115,7 @@ export default function AccessibilityPage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Flip each switch in the Accessibility Audit and the form changes to

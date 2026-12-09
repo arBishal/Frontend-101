@@ -33,10 +33,10 @@ const concept = getConcept("responsiveness");
 
 export default function ResponsivenessPage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>What is responsive design?</SectionLabel>
         <p>
           You built a three-column dashboard that looks sharp on a 27-inch
@@ -64,7 +64,7 @@ export default function ResponsivenessPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           More than half of all web traffic is on phones. A layout that only
@@ -106,7 +106,7 @@ export default function ResponsivenessPage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Use the device buttons to snap to common sizes, or drag the handle on

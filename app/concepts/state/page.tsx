@@ -33,10 +33,10 @@ const concept = getConcept("state");
 
 export default function StatePage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>What is state?</SectionLabel>
         <p>
           State is data that changes over time. A plain HTML page is static: its
@@ -58,7 +58,7 @@ export default function StatePage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without state, keeping the screen current means finding the right DOM
@@ -110,7 +110,7 @@ export default function StatePage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-3 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           The profile card is driven by three pieces of state. Edit the name,
