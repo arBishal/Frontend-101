@@ -4,8 +4,8 @@ import { cn } from "@/app/lib/cn";
 type SectionLabelProps = {
   children: React.ReactNode;
   className?: string;
-  // Section labels double as deep-link anchors. Opt out where the label isn't a
-  // navigable section (e.g. inside Takeaway).
+  // Section headings double as deep-link anchors + TOC entries. Opt out where
+  // the heading isn't a navigable section.
   anchor?: boolean;
 };
 
@@ -26,25 +26,32 @@ export default function SectionLabel({
     anchor && typeof children === "string" ? slugify(children) : undefined;
 
   return (
-    <p
+    <h2
       id={id}
       data-toc={id ? "" : undefined}
       className={cn(
-        "font-mono font-medium tracking-wide text-zinc-600 uppercase dark:text-zinc-300",
+        "text-strong flex gap-3 text-xl font-semibold lg:text-2xl",
         id && "group scroll-mt-20",
         className,
       )}
     >
-      {children}
-      {id && (
-        <a
-          href={`#${id}`}
-          aria-label={`Link to the ${children} section`}
-          className="text-subtle hover:text-strong ml-2 inline-flex align-middle opacity-0 transition-opacity group-hover:opacity-100 focus-visible:opacity-100"
-        >
-          <Link2 className="size-3.5" aria-hidden="true" />
-        </a>
-      )}
-    </p>
+      {/* Emerald accent bar — the site's one accent, marking each section. */}
+      <span
+        aria-hidden="true"
+        className="w-1 shrink-0 rounded-full bg-emerald-500"
+      />
+      <span>
+        {children}
+        {id && (
+          <a
+            href={`#${id}`}
+            aria-label={`Link to the ${children} section`}
+            className="text-subtle hover:text-strong ml-2 inline-flex align-middle opacity-0 transition-opacity group-hover:opacity-100 focus-visible:opacity-100"
+          >
+            <Link2 className="size-4" aria-hidden="true" />
+          </a>
+        )}
+      </span>
+    </h2>
   );
 }

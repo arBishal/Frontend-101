@@ -115,10 +115,10 @@ const concept = getConcept("frameworks");
 
 export default function FrameworksPage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>What is a framework?</SectionLabel>
         <p>
           Writing vanilla HTML and JavaScript is like giving a driver
@@ -136,7 +136,7 @@ export default function FrameworksPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Without a framework, you create, update, and remove HTML elements by
@@ -165,7 +165,7 @@ export default function FrameworksPage() {
         <FrameworkDemo />
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>What to notice</SectionLabel>
         <p>
           The live demo is the same in both worlds: a todo list you can add to,
@@ -259,7 +259,7 @@ export default function FrameworksPage() {
         Next.js) are built on.
       </p>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>Which one should you pick?</SectionLabel>
         <p>
           The best framework is the one your team knows and your project needs.

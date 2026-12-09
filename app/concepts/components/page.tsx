@@ -33,10 +33,10 @@ const concept = getConcept("components");
 
 export default function ComponentsPage() {
   return (
-    <div className="flex flex-col gap-8 text-sm lg:text-base">
+    <div className="flex flex-col gap-8 text-base lg:text-lg">
       <ConceptHeader title={concept.title} subtitle={concept.description} />
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>What is a component?</SectionLabel>
         <p>
           A component is a self-contained, reusable piece of UI. Instead of
@@ -64,7 +64,7 @@ export default function ComponentsPage() {
         </p>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>Why it matters</SectionLabel>
         <p>
           Picture styling a Submit button forty times across an app by hand. A
@@ -113,7 +113,7 @@ export default function ComponentsPage() {
         </ul>
       </div>
 
-      <div className="space-y-3 text-sm lg:text-base">
+      <div className="space-y-4 text-base lg:text-lg">
         <SectionLabel>How it works</SectionLabel>
         <p>
           Toggle <code className="text-code">disabled</code> on any row of the
